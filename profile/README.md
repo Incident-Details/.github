@@ -16,6 +16,12 @@ cited.
 - **Supply-chain links:** which incidents came from a breached supplier, and who else that supplier serves.
 - **Open data:** a JSON API, STIX 2.1 over TAXII 2.1, MISP, CSV, and an RSS feed. Records are CC BY 4.0.
 
+## Open data
+
+Every record is also a file: [incident-details-data](https://github.com/Incident-Details/incident-details-data) holds
+each incident as IRF JSON with a CSV index, rewritten at each publication, so its history is the history of the
+records. CC BY 4.0.
+
 ## Open standards
 
 | Standard | Defines | Like |
@@ -37,6 +43,6 @@ https://www.incidentdetails.com/api/v1/score?vector=ISS:1.0/PB:M/PS:2/OB:L/OS:3/
 
 ## Get involved
 
-- A fact is wrong or missing: open an issue on the standards repository with the record's INC ID and a source.
+- A fact is wrong or missing: open an issue on [incident-details-data](https://github.com/Incident-Details/incident-details-data/issues) with the record's INC ID and a source.
 - The standards fall short on a real incident: open an issue describing the incident, the result the standard gives
   and the result you expect.
