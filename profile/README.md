@@ -1,4 +1,4 @@
-# Incident Details
+<p><img src="https://www.incidentdetails.com/brand/incident-details-logo-light.png#gh-light-mode-only" alt="Incident Details" width="400"><img src="https://www.incidentdetails.com/brand/incident-details-logo-dark.png#gh-dark-mode-only" alt="Incident Details" width="400"></p>
 
 **One record per cyber incident: a permanent name, a severity score anyone can recompute, and the sources behind
 every fact.** Free to read at [incidentdetails.com](https://www.incidentdetails.com).
